@@ -1,4 +1,6 @@
 USE ecommercedb;
+-- INSERTING DATA INTO customers TABLE
+
 INSERT INTO customers
 (customer_name, city, email, registration_date)
 VALUES
@@ -11,7 +13,7 @@ VALUES
 ('Mayank', 'Hanumangarh', 'mayank@gmail.com', '2016-09-08'),
 ('Piyush', 'Kota', 'Piyush@gmail.com', '2018-08-05');
 
--- STEP 7: Insert products
+-- INSERTING DATA INTO Product TABLE
 INSERT INTO Product
 (Product_name, category, price, stock_quantity)
 VALUES
@@ -26,7 +28,7 @@ VALUES
 ('Smart Watches', 'Fashion', 2999, 8),
 ('Mixer', 'kitchen', 3200, 8);
 
-
+-- INSERTING DATA INTO orders TABLE
 INSERT INTO orders
 (order_id, customer_id, order_date, status)
 VALUES
@@ -51,7 +53,7 @@ VALUES
 (119, 2, '2026-08-07 10:00:00', 'Delivered'),
 (120, 6, '2026-08-08 10:00:00', 'Pending');
 
-
+-- INSERTING DATA INTO orderdetails TABLE
 INSERT INTO orderdetails
 (order_detail_id, order_id, Product_id, quantity, unit_price)
 VALUES
