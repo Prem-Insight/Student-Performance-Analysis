@@ -1,0 +1,61 @@
+exam_id,student_id,student_name,age,gender,city,admission_date,course_id,course_name,course_fee,marks,exam_date
+1001,101,Prem Kumar,20,Male,Jaipur,2025-07-10,1,Python,8500.0,85,2025-09-01
+1002,101,Prem Kumar,20,Male,Jaipur,2025-07-10,3,Java,9000.0,79,2025-10-01
+1003,102,Rahul Sharma,21,Male,Delhi,2025-07-11,2,SQL,7000.0,72,2025-09-02
+1004,102,Rahul Sharma,21,Male,Delhi,2025-07-11,4,Data Analytics,12000.0,88,2025-10-02
+1005,103,Aman Verma,19,Male,Jaipur,2025-07-12,3,Java,9000.0,91,2025-09-03
+1006,103,Aman Verma,19,Male,Jaipur,2025-07-12,5,Statistics,6500.0,63,2025-10-03
+1007,104,Priya Singh,22,Female,Mumbai,2025-07-13,4,Data Analytics,12000.0,65,2025-09-04
+1008,104,Priya Singh,22,Female,Mumbai,2025-07-13,1,Python,8500.0,92,2025-10-04
+1009,105,Rohit Meena,21,Male,Kota,2025-07-14,5,Statistics,6500.0,78,2025-09-05
+1010,105,Rohit Meena,21,Male,Kota,2025-07-14,2,SQL,7000.0,47,2025-10-05
+1011,106,Neha Gupta,20,Female,Jodhpur,2025-07-15,1,Python,8500.0,88,2025-09-06
+1012,106,Neha Gupta,20,Female,Jodhpur,2025-07-15,3,Java,9000.0,81,2025-10-06
+1013,107,Arjun Patel,23,Male,Ahmedabad,2025-07-16,2,SQL,7000.0,54,2025-09-07
+1014,107,Arjun Patel,23,Male,Ahmedabad,2025-07-16,4,Data Analytics,12000.0,69,2025-10-07
+1015,108,Sneha Jain,19,Female,Jaipur,2025-07-17,3,Java,9000.0,96,2025-09-08
+1016,108,Sneha Jain,19,Female,Jaipur,2025-07-17,5,Statistics,6500.0,75,2025-10-08
+1017,109,Vikas Yadav,22,Male,Delhi,2025-07-18,4,Data Analytics,12000.0,39,2025-09-09
+1018,109,Vikas Yadav,22,Male,Delhi,2025-07-18,1,Python,8500.0,86,2025-10-09
+1019,110,Anjali Rao,20,Female,Udaipur,2025-07-19,5,Statistics,6500.0,74,2025-09-10
+1020,110,Anjali Rao,20,Female,Udaipur,2025-07-19,2,SQL,7000.0,55,2025-10-10
+1021,111,Karan Joshi,21,Male,Jodhpur,2025-07-20,1,Python,8500.0,82,2025-09-11
+1022,111,Karan Joshi,21,Male,Jodhpur,2025-07-20,3,Java,9000.0,90,2025-10-11
+1023,112,Pooja Sharma,22,Female,Kota,2025-07-21,2,SQL,7000.0,67,2025-09-12
+1024,112,Pooja Sharma,22,Female,Kota,2025-07-21,4,Data Analytics,12000.0,42,2025-10-12
+1025,113,Mohit Saini,19,Male,Jaipur,2025-07-22,3,Java,9000.0,93,2025-09-13
+1026,113,Mohit Saini,19,Male,Jaipur,2025-07-22,5,Statistics,6500.0,77,2025-10-13
+1027,114,Isha Kapoor,20,Female,Mumbai,2025-07-23,4,Data Analytics,12000.0,58,2025-09-14
+1028,114,Isha Kapoor,20,Female,Mumbai,2025-07-23,1,Python,8500.0,84,2025-10-14
+1029,115,Deepak Kumar,24,Male,Delhi,2025-07-24,5,Statistics,6500.0,76,2025-09-15
+1030,115,Deepak Kumar,24,Male,Delhi,2025-07-24,2,SQL,7000.0,61,2025-10-15
+1031,116,Riya Choudhary,21,Female,Ajmer,2025-07-25,1,Python,8500.0,85,2025-09-16
+1032,116,Riya Choudhary,21,Female,Ajmer,2025-07-25,3,Java,9000.0,79,2025-10-16
+1033,117,Sahil Khan,22,Male,Jaipur,2025-07-26,2,SQL,7000.0,72,2025-09-17
+1034,117,Sahil Khan,22,Male,Jaipur,2025-07-26,4,Data Analytics,12000.0,88,2025-10-17
+1035,118,Tanya Agarwal,19,Female,Kota,2025-07-27,3,Java,9000.0,91,2025-09-18
+1036,118,Tanya Agarwal,19,Female,Kota,2025-07-27,5,Statistics,6500.0,63,2025-10-18
+1037,119,Manish Bairwa,23,Male,Jodhpur,2025-07-28,4,Data Analytics,12000.0,65,2025-09-19
+1038,119,Manish Bairwa,23,Male,Jodhpur,2025-07-28,1,Python,8500.0,92,2025-10-19
+1039,120,Kavita Mehta,20,Female,Udaipur,2025-07-29,5,Statistics,6500.0,78,2025-09-20
+1040,120,Kavita Mehta,20,Female,Udaipur,2025-07-29,2,SQL,7000.0,47,2025-10-20
+1041,121,Nitin Soni,21,Male,Ajmer,2025-07-30,1,Python,8500.0,88,2025-09-21
+1042,121,Nitin Soni,21,Male,Ajmer,2025-07-30,3,Java,9000.0,81,2025-10-21
+1043,122,Simran Kaur,22,Female,Delhi,2025-07-31,2,SQL,7000.0,54,2025-09-22
+1044,122,Simran Kaur,22,Female,Delhi,2025-07-31,4,Data Analytics,12000.0,69,2025-10-22
+1045,123,Varun Mishra,20,Male,Mumbai,2025-08-01,3,Java,9000.0,96,2025-09-23
+1046,123,Varun Mishra,20,Male,Mumbai,2025-08-01,5,Statistics,6500.0,75,2025-10-23
+1047,124,Divya Pareek,19,Female,Jaipur,2025-08-02,4,Data Analytics,12000.0,39,2025-09-24
+1048,124,Divya Pareek,19,Female,Jaipur,2025-08-02,1,Python,8500.0,86,2025-10-24
+1049,125,Gaurav Choudhary,24,Male,Kota,2025-08-03,5,Statistics,6500.0,74,2025-09-25
+1050,125,Gaurav Choudhary,24,Male,Kota,2025-08-03,2,SQL,7000.0,55,2025-10-25
+1051,126,Meera Rathore,21,Female,Jodhpur,2025-08-04,1,Python,8500.0,82,2025-09-26
+1052,126,Meera Rathore,21,Female,Jodhpur,2025-08-04,3,Java,9000.0,90,2025-10-26
+1053,127,Harsh Vardhan,22,Male,Udaipur,2025-08-05,2,SQL,7000.0,67,2025-09-27
+1054,127,Harsh Vardhan,22,Male,Udaipur,2025-08-05,4,Data Analytics,12000.0,42,2025-10-27
+1055,128,Nisha Kumari,20,Female,Ajmer,2025-08-06,3,Java,9000.0,93,2025-09-28
+1056,128,Nisha Kumari,20,Female,Ajmer,2025-08-06,5,Statistics,6500.0,77,2025-10-28
+1057,129,Yash Raj,19,Male,Delhi,2025-08-07,4,Data Analytics,12000.0,58,2025-09-29
+1058,129,Yash Raj,19,Male,Delhi,2025-08-07,1,Python,8500.0,84,2025-10-29
+1059,130,Sakshi Jain,23,Female,Jaipur,2025-08-08,5,Statistics,6500.0,76,2025-09-30
+1060,130,Sakshi Jain,23,Female,Jaipur,2025-08-08,2,SQL,7000.0,61,2025-10-30
