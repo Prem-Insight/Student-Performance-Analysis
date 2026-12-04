@@ -5,13 +5,13 @@ from numpy.ma import count
 import numpy as np
 import pandas as pd
 df=pd.read_csv("student_performance.csv")
-# print(df)
+print(df)
 
-# Create a numpy array using marks
+#Q1- Create a numpy array using marks
 marks = np.array(df["marks"])
 print(marks)
 
-# calculate the mean, mode and median values
+#Q2- calculate the mean, mode and median values
 means1 = np.mean(df["marks"])
 print("mean:",means1)
 
@@ -29,7 +29,7 @@ print("Maximum marks:",np.sum(marks >80))
 print("Manimum  marks:",np.sum(marks <40))
 
 
-# loc is use to select the specif ccolumn or rows in the dataaset 
+#Q3- loc is use to select the specif ccolumn or rows in the dataaset 
 high_marks = df.loc[df['marks'] > 75, 'marks'].to_numpy()
 print(high_marks)
 
@@ -37,7 +37,7 @@ Average =np.average(df['marks'])
 differnces = df['marks']-Average
 print("Difference:",differnces)
 
-# To find the top 10 marks using numpy
+#Q4- To find the top 10 marks using numpy
 marks = np.array(df["marks"])
 top_marks = np.sort(marks)[::-1][:10]
 print(top_marks)
